@@ -38,8 +38,19 @@ nav b{font-family:Anton,sans-serif;font-weight:400;font-size:20px;letter-spacing
 nav div{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px}
 nav a{text-decoration:none;opacity:.85}
 nav a:hover{opacity:1;color:var(--red2)}
-nav a.cta{opacity:1;background:var(--red);color:#fff;padding:6px 14px;border-radius:999px}
-nav a.cta:hover{background:var(--red2);color:#fff}
+nav{text-shadow:0 1px 6px #0009}
+nav>div{margin-left:auto}
+.dlm{position:relative;z-index:40}
+.dlm summary{list-style:none;cursor:pointer;background:var(--red);color:#fff;font-weight:600;font-size:15px;padding:7px 16px;border-radius:999px;text-shadow:none;display:flex;align-items:center;gap:8px;min-height:36px}
+.dlm summary::-webkit-details-marker{display:none}
+.dlm summary::after{content:"";width:7px;height:7px;border-right:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+.dlm[open] summary::after{transform:rotate(-135deg) translateY(-1px)}
+.dlm summary:hover{background:var(--red2)}
+.dlm .menu{position:absolute;z-index:40;right:0;top:calc(100% + 8px);background:#151513;border:1px solid var(--line);border-radius:12px;padding:6px;min-width:190px;display:grid;box-shadow:0 12px 30px #0008;text-shadow:none}
+.dlm .menu a{display:flex;justify-content:space-between;align-items:center;padding:11px 12px;border-radius:8px;text-decoration:none;opacity:1;font-size:15px;min-height:44px}
+.dlm .menu a span{font-size:12px;color:var(--mute);border:1px solid var(--line);border-radius:4px;padding:1px 6px}
+.dlm .menu a:hover{background:var(--red);color:#fff}
+.dlm .menu a:hover span{color:#fff;border-color:#fff8}
 .hero{position:relative;min-height:min(100svh,940px);display:grid;align-items:end;overflow:hidden}
 .hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0c0c0bf0 0%,#0c0c0b99 45%,#0c0c0b10 75%),linear-gradient(0deg,#0c0c0b 0%,#0c0c0b00 35%)}
@@ -125,12 +136,12 @@ footer h2{font-size:clamp(56px,10vw,140px);line-height:.9}
 #lb.on{display:flex}
 #lb img{max-height:100%;max-width:100%;object-fit:contain}
 @media(max-width:900px){.head,.xp{grid-template-columns:minmax(0,1fr)}.xp h2{position:static}.cols,.kit{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.strip,.contact{grid-template-columns:repeat(2,minmax(0,1fr))}.strip div:nth-child(3){border-left:0}.strip div:nth-child(n+3){border-top:1px solid var(--line)}}
-@media(max-width:600px){nav{background:#0c0c0bf2;padding-block:10px}nav div{gap:4px 16px;font-size:14px;width:100%;flex-wrap:nowrap;overflow-x:auto}nav div a{flex:none;padding:6px 0}nav a.cta{padding:6px 12px}.hero .in{padding-top:130px}.yoga,.fan{grid-template-columns:minmax(0,1fr)}.fan .shot{aspect-ratio:3/4}.fan figure:first-child .shot{aspect-ratio:16/9}.stills{grid-template-columns:repeat(2,minmax(0,1fr))}.photo .a,.photo .b,.photo .c{grid-column:span 6}.tix,.contact{grid-template-columns:minmax(0,1fr)}.hero::after{background:linear-gradient(0deg,#0c0c0b 10%,#0c0c0b88 60%,#0c0c0b33)}}
+@media(max-width:600px){nav{background:#0c0c0bf2;padding-block:10px}nav>div{order:3;margin-left:0}nav div{gap:4px 16px;font-size:14px;width:100%;flex-wrap:nowrap;overflow-x:auto}nav div a{flex:none;padding:6px 0}.hero .in{padding-top:130px}.yoga,.fan{grid-template-columns:minmax(0,1fr)}.fan .shot{aspect-ratio:3/4}.fan figure:first-child .shot{aspect-ratio:16/9}.stills{grid-template-columns:repeat(2,minmax(0,1fr))}.photo .a,.photo .b,.photo .c{grid-column:span 6}.tix,.contact{grid-template-columns:minmax(0,1fr)}.hero::after{background:linear-gradient(0deg,#0c0c0b 10%,#0c0c0b88 60%,#0c0c0b33)}}
 @media(prefers-reduced-motion:reduce){.shot img{transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav><b>JITAO YE</b><div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a><a class="cta" href="Jitao_Ye_Resume.pdf" target="_blank" rel="noopener">Resume</a></div></nav>
+<nav><b>JITAO YE</b><div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div><details class="dlm"><summary>Download</summary><div class="menu"><a href="Jitao_Ye_Resume.pdf" target="_blank" rel="noopener">Resume <span>PDF</span></a><a href="Jitao_Ye_Portfolio.pdf" target="_blank" rel="noopener">Portfolio <span>PDF</span></a></div></details></nav>
 
 <header class="hero">
   <img class="poster" src="assets/bnd_33.jpg" alt="">
@@ -327,6 +338,8 @@ footer h2{font-size:clamp(56px,10vw,140px);line-height:.9}
   document.querySelectorAll('.shot img').forEach(i=>i.addEventListener('click',()=>{li.src=i.src;li.alt=i.alt;lb.classList.add('on')}));
   lb.addEventListener('click',()=>lb.classList.remove('on'));
   document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+  const dm=document.querySelector('.dlm');
+  document.addEventListener('click',e=>{if(dm.open&&!dm.contains(e.target))dm.open=false});
   const v=document.getElementById('heroVid');
   const c=navigator.connection||{};
   const ok=!matchMedia('(prefers-reduced-motion: reduce)').matches&&!c.saveData&&!/(^|-)2g$/.test(c.effectiveType||'')&&innerWidth>600;
