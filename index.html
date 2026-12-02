@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jitao Ye Portfolio</title>
+<meta name="description" content="Jitao Ye is a Sydney-based creative content and brand marketer. Portfolio of launch films, brand campaigns, short-form video, photography and design.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jitao Ye | Creative Content & Brand Marketing">
+<meta property="og:description" content="Launch films, brand campaigns, short-form video, photography and design, made end to end in Sydney.">
+<meta property="og:url" content="https://yapjt007.github.io/jitaoye/">
+<meta property="og:image" content="https://yapjt007.github.io/jitaoye/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23c8102e'/%3E%3Ctext x='32' y='45' font-family='Impact,Arial Narrow,sans-serif' font-size='36' fill='%23f1ece3' text-anchor='middle'%3EJY%3C/text%3E%3C/svg%3E">
 <link rel="artifact-thumbnail" href="thumb.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,6 +38,8 @@ nav b{font-family:Anton,sans-serif;font-weight:400;font-size:20px;letter-spacing
 nav div{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px}
 nav a{text-decoration:none;opacity:.85}
 nav a:hover{opacity:1;color:var(--red2)}
+nav a.cta{opacity:1;background:var(--red);color:#fff;padding:6px 14px;border-radius:999px}
+nav a.cta:hover{background:var(--red2);color:#fff}
 .hero{position:relative;min-height:min(100svh,940px);display:grid;align-items:end;overflow:hidden}
 .hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0c0c0bf0 0%,#0c0c0b99 45%,#0c0c0b10 75%),linear-gradient(0deg,#0c0c0b 0%,#0c0c0b00 35%)}
@@ -43,7 +53,7 @@ nav a:hover{opacity:1;color:var(--red2)}
 .strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .strip div{padding:22px max(2vw,16px);border-left:1px solid var(--line)}
 .strip div:first-child{border-left:0}
-.strip strong{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(22px,2.4vw,30px);line-height:1.1}
+.strip strong{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(20px,2vw,26px);line-height:1.1;margin-bottom:4px}
 .strip span{color:var(--mute);font-size:15px}
 .case{border-top:1px solid var(--line)}
 .head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end;margin-bottom:clamp(28px,4vw,48px)}
@@ -107,36 +117,65 @@ footer h2{font-size:clamp(56px,10vw,140px);line-height:.9}
 .contact span{display:block;font-size:14px;color:#ffd9d4}
 .contact a,.contact b{font-weight:600;font-size:17px;text-decoration:none;overflow-wrap:anywhere}
 .contact a:hover{text-decoration:underline}
-.small{font-size:14px;color:#ffd9d4;margin-top:40px}
+.small{font-size:14px;color:#ffd9d4;margin-top:28px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.dl a{background:#0c0c0b;color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.dl a:hover{background:#fff;color:var(--red)}
 #lb{position:fixed;inset:0;z-index:50;background:#000000ee;display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
 #lb.on{display:flex}
 #lb img{max-height:100%;max-width:100%;object-fit:contain}
 @media(max-width:900px){.head,.xp{grid-template-columns:minmax(0,1fr)}.xp h2{position:static}.cols,.kit{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.strip,.contact{grid-template-columns:repeat(2,minmax(0,1fr))}.strip div:nth-child(3){border-left:0}.strip div:nth-child(n+3){border-top:1px solid var(--line)}}
-@media(max-width:600px){nav div{display:none}.yoga,.fan{grid-template-columns:minmax(0,1fr)}.fan .shot{aspect-ratio:3/4}.fan figure:first-child .shot{aspect-ratio:16/9}.stills{grid-template-columns:repeat(2,minmax(0,1fr))}.photo .a,.photo .b,.photo .c{grid-column:span 6}.tix,.contact{grid-template-columns:minmax(0,1fr)}.hero::after{background:linear-gradient(0deg,#0c0c0b 10%,#0c0c0b88 60%,#0c0c0b33)}}
+@media(max-width:600px){nav{background:#0c0c0bf2;padding-block:10px}nav div{gap:4px 16px;font-size:14px;width:100%;flex-wrap:nowrap;overflow-x:auto}nav div a{flex:none;padding:6px 0}nav a.cta{padding:6px 12px}.hero .in{padding-top:130px}.yoga,.fan{grid-template-columns:minmax(0,1fr)}.fan .shot{aspect-ratio:3/4}.fan figure:first-child .shot{aspect-ratio:16/9}.stills{grid-template-columns:repeat(2,minmax(0,1fr))}.photo .a,.photo .b,.photo .c{grid-column:span 6}.tix,.contact{grid-template-columns:minmax(0,1fr)}.hero::after{background:linear-gradient(0deg,#0c0c0b 10%,#0c0c0b88 60%,#0c0c0b33)}}
 @media(prefers-reduced-motion:reduce){.shot img{transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav><b>JITAO YE</b><div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#toolkit">Toolkit</a><a href="#contact">Contact</a></div></nav>
+<nav><b>JITAO YE</b><div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a><a class="cta" href="Jitao_Ye_Resume.pdf" target="_blank" rel="noopener">Resume</a></div></nav>
 
 <header class="hero">
   <img class="poster" src="assets/bnd_33.jpg" alt="">
-  <video id="heroVid" autoplay muted loop playsinline poster="assets/bnd_33.jpg" src="assets/hero.mp4"></video>
+  <video id="heroVid" muted loop playsinline preload="none" poster="assets/bnd_33.jpg" data-src="assets/hero.mp4"></video>
   <div class="in">
     <h1>Jitao<br>Ye<span>.</span></h1>
-    <p class="lede">Content and brand creator in Sydney. I shoot, cut and design campaign assets end to end, from a studio's launch poster to a 4K city film, and I lead media for student societies at the University of Sydney.</p>
-    <div class="tags"><a href="#yoga">Brand campaign</a><a href="#bnd">Short-form video</a><a href="#photo">Photography</a><a href="#design">Visual design</a></div>
+    <p class="lede">Creative content and brand marketing in Sydney. I plan, shoot, edit and design campaign assets end to end, from a Formula Student car launch film to a yoga studio's trial campaign, and I lead media for student societies at the University of Sydney.</p>
+    <div class="tags"><a href="#launch">Launch film</a><a href="#yoga">Brand campaign</a><a href="#bnd">Short-form video</a><a href="#photo">Photography</a><a href="#design">Visual design</a></div>
   </div>
 </header>
 
 <div class="strip">
-  <div><strong>4 media roles</strong><span>SUBSA, Sydney Motorsport, Sydney Marketing Society, yoga studio</span></div>
-  <div><strong>4K video</strong><span>Shot on Sony A7CII, graded and cut in DaVinci Resolve and CapCut</span></div>
+  <div><strong>Creative &amp; marketing experience</strong><span>SUBSA, Sydney Motorsport, Sydney Marketing Society, yoga studio</span></div>
+  <div><strong>End-to-end video production</strong><span>Planning, shooting on Sony α7C II, editing in DaVinci Resolve and CapCut</span></div>
   <div><strong>Bilingual</strong><span>Fluent English, native Mandarin, for Australian and Chinese audiences</span></div>
   <div><strong>@cyber_yap</strong><span>My Instagram for photography, design and edits</span></div>
 </div>
 
 <main id="work">
+<!-- CASE: SYDNEY MOTORSPORT -->
+<section class="case band" id="launch"><div class="wrap">
+  <div class="head">
+    <div><span class="kind">Team project · Brand storytelling · Sponsor exposure</span><h2>SM25B launch film: one creator, two days</h2></div>
+    <p>Sydney Motorsport, the University of Sydney's Formula Student team, needed a film to unveil its 2026 car to sponsors, the university and fans. I planned, shot and edited the whole 81-second 4K film on my own, from first shot to final cut in two days.</p>
+  </div>
+  <dl class="facts">
+    <div><dt>Client</dt><dd>Sydney Motorsport, University of Sydney</dd></div>
+    <div><dt>Role</dt><dd>Sole director, videographer and editor</dd></div>
+    <div><dt>Timeline</dt><dd>2 days, shoot to final cut</dd></div>
+    <div><dt>Deliverable</dt><dd>81-second 4K launch film</dd></div>
+  </dl>
+  <figure class="reel"><video controls playsinline preload="none" poster="assets/sm_52.jpg" src="assets/launch.mp4"></video></figure>
+  <div class="stills">
+    <div class="shot"><img loading="lazy" decoding="async" src="assets/sm_8.jpg" alt="Driver putting on a helmet in low light"></div>
+    <div class="shot"><img loading="lazy" decoding="async" src="assets/sm_23.jpg" alt="Engineers working on the car's chassis in the workshop"></div>
+    <div class="shot"><img loading="lazy" decoding="async" src="assets/sm_41.jpg" alt="Team members in high-voltage safety gloves"></div>
+    <div class="shot"><img loading="lazy" decoding="async" src="assets/sm_66.jpg" alt="Chief engineer introduced beside the car at the Quadrangle"></div>
+  </div>
+  <div class="cols">
+    <div><h3>The story</h3><p>Three acts in 81 seconds: the tension of a driver suiting up, the build behind the car in carbon fibre, high-voltage systems and data, then a shattered-frame reveal of SM25B and the people who made it.</p></div>
+    <div><h3>Speed without shortcuts</h3><p>Working alone on a two-day deadline, I directed and filmed every scene, from the workshop and the lab to the campus reveal, then edited, titled and finished the 4K cut myself.</p></div>
+    <div><h3>Built for sponsors</h3><p>Sponsor logos sit naturally on the car, uniforms and safety gear, team leads get named lower thirds, and a full partner end card closes the film. As a mechanical engineering student, I knew which technical details would resonate.</p></div>
+  </div>
+</div></section>
+
 <!-- CASE: YOGA -->
 <section class="case band" id="yoga"><div class="wrap">
   <div class="head">
@@ -150,9 +189,9 @@ footer h2{font-size:clamp(56px,10vw,140px);line-height:.9}
     <div><dt>Tools</dt><dd>Adobe Photoshop</dd></div>
   </dl>
   <div class="yoga">
-    <figure><div class="shot" style="aspect-ratio:9/16"><img src="assets/yoga_poster.jpg" alt="Vertical poster for a three-session private yoga trial"></div><figcaption>9:16 poster for WeChat sharing</figcaption></figure>
+    <figure><div class="shot" style="aspect-ratio:9/16"><img loading="lazy" decoding="async" src="assets/yoga_poster.jpg" alt="Vertical poster for a three-session private yoga trial"></div><figcaption>9:16 poster for WeChat sharing</figcaption></figure>
     <div class="r">
-      <figure><div class="shot" style="aspect-ratio:16/9"><img src="assets/yoga_banner.jpg" alt="Horizontal carousel banner for the same campaign"></div><figcaption>16:9 carousel banner for the WeChat Official Account and Mini Program</figcaption></figure>
+      <figure><div class="shot" style="aspect-ratio:16/9"><img loading="lazy" decoding="async" src="assets/yoga_banner.jpg" alt="Horizontal carousel banner for the same campaign"></div><figcaption>16:9 carousel banner for the WeChat Official Account and Mini Program. Prices and contact details are redacted for client confidentiality.</figcaption></figure>
       <div class="note"><h3>Design decisions</h3><ul>
         <li>Warm dark palette and serif headline to move the studio upmarket, away from discount-style gym ads.</li>
         <li>The offer reads in three seconds: trial name, “choose 3 of 9” Pilates, yoga and body-sculpt classes, then the price.</li>
@@ -174,16 +213,16 @@ footer h2{font-size:clamp(56px,10vw,140px);line-height:.9}
     <div><span class="kind p">Personal work · Short film</span><h2>Brand New Day: Sydney, seen up close</h2></div>
     <p>A 55-second 4K city film released on Instagram, timed to the buzz around <i>Spider-Man: Brand New Day</i>. It borrows the film's title and its feeling of a fresh start, then tells it through Sydney's harbour, wildlife and everyday people.</p>
   </div>
-  <figure class="reel"><video controls playsinline preload="metadata" poster="assets/bnd_33.jpg" src="assets/brand_new_day.mp4"></video></figure>
+  <figure class="reel"><video controls playsinline preload="none" poster="assets/bnd_33.jpg" src="assets/brand_new_day.mp4"></video></figure>
   <div class="stills">
-    <div class="shot"><img src="assets/bnd_11.jpg" alt="Giraffes with the Opera House behind"></div>
-    <div class="shot"><img src="assets/bnd_15.jpg" alt="Couple taking a selfie under the Harbour Bridge"></div>
-    <div class="shot"><img src="assets/bnd_4.jpg" alt="Bird on a branch, credit title"></div>
-    <div class="shot"><img src="assets/bnd_48.jpg" alt="Silhouettes on the harbour at golden hour"></div>
+    <div class="shot"><img loading="lazy" decoding="async" src="assets/bnd_11.jpg" alt="Giraffes with the Opera House behind"></div>
+    <div class="shot"><img loading="lazy" decoding="async" src="assets/bnd_15.jpg" alt="Couple taking a selfie under the Harbour Bridge"></div>
+    <div class="shot"><img loading="lazy" decoding="async" src="assets/bnd_4.jpg" alt="Bird on a branch, credit title"></div>
+    <div class="shot"><img loading="lazy" decoding="async" src="assets/bnd_48.jpg" alt="Silhouettes on the harbour at golden hour"></div>
   </div>
   <div class="cols">
-    <div><h3>The hook</h3><p>Trend-jacking a major film release. The title card links the video to a conversation people are already having, which helps it get found.</p></div>
-    <div><h3>The craft</h3><p>Shot on a Sony A7CII with a Tamron 28–200mm. The long end compresses the Opera House and the Bridge behind people and animals, giving familiar landmarks a new angle.</p></div>
+    <div><h3>The hook</h3><p>Leveraging film-related social media trends. The title card links the video to a conversation people are already having, which helps it get found.</p></div>
+    <div><h3>The craft</h3><p>Shot on a Sony α7C II with a Tamron 28–200mm. The long end compresses the Opera House and the Bridge behind people and animals, giving familiar landmarks a new angle.</p></div>
     <div><h3>The edit</h3><p>Spaced, cinematic credit titles and beat-matched cuts, built to hold attention in the first two seconds of a Reel.</p></div>
   </div>
 </div></section>
@@ -194,12 +233,12 @@ footer h2{font-size:clamp(56px,10vw,140px);line-height:.9}
     <div><span class="kind">Personal work · Reel</span><h2>3 Months in China</h2></div>
     <p>An 18-second Chinese New Year reel. Bold red frames, condensed type and cut-out compositing turn three months of travel footage into one fast, graphic story built for vertical feeds.</p>
   </div>
-  <figure class="reel"><video controls playsinline preload="metadata" poster="assets/ny_2.jpg" src="assets/new_year.mp4"></video></figure>
+  <figure class="reel"><video controls playsinline preload="none" poster="assets/ny_2.jpg" src="assets/new_year.mp4"></video></figure>
   <div class="stills">
-    <div class="shot"><img src="assets/ny_cover.jpg" alt="Lion dance head in red light"></div>
-    <div class="shot"><img src="assets/ny_11.jpg" alt="Mahjong charms close-up"></div>
-    <div class="shot"><img src="assets/ny_5.jpg" alt="Two people composited standing on a container ship"></div>
-    <div class="shot"><img src="assets/ny_8.jpg" alt="Seagull on a tilted plane of water over red"></div>
+    <div class="shot"><img loading="lazy" decoding="async" src="assets/ny_cover.jpg" alt="Lion dance head in red light"></div>
+    <div class="shot"><img loading="lazy" decoding="async" src="assets/ny_11.jpg" alt="Mahjong charms close-up"></div>
+    <div class="shot"><img loading="lazy" decoding="async" src="assets/ny_5.jpg" alt="Two people composited standing on a container ship"></div>
+    <div class="shot"><img loading="lazy" decoding="async" src="assets/ny_8.jpg" alt="Seagull on a tilted plane of water over red"></div>
   </div>
   <div class="cols">
     <div><h3>Visual system</h3><p>One festive red as the brand colour of the piece, used as frames, wipes and title cards, so every shot reads as part of a set.</p></div>
@@ -215,15 +254,15 @@ footer h2{font-size:clamp(56px,10vw,140px);line-height:.9}
     <p>Stills that do the work of a campaign: a city event shot for colour and scale, and a product shoot lit to sell detail. Edited in Lightroom and Photoshop.</p>
   </div>
   <div class="photo">
-    <figure class="a shot"><img src="assets/vivid1.jpg" alt="Sydney Opera House lit during Vivid with light trails"></figure>
-    <div class="b"><div class="shot"><img src="assets/vivid2.jpg" alt="Opera House sails with streaking lights"></div><div class="shot"><img src="assets/vivid3.jpg" alt="Opera House with vertical light streaks"></div></div>
+    <figure class="a shot"><img loading="lazy" decoding="async" src="assets/vivid1.jpg" alt="Sydney Opera House lit during Vivid with light trails"></figure>
+    <div class="b"><div class="shot"><img loading="lazy" decoding="async" src="assets/vivid2.jpg" alt="Opera House sails with streaking lights"></div><div class="shot"><img loading="lazy" decoding="async" src="assets/vivid3.jpg" alt="Opera House with vertical light streaks"></div></div>
   </div>
   <figcaption>Vivid Sydney. Shot and edited to turn the light show into speed and colour.</figcaption>
   <div class="sub"><h3>Product shoot</h3><p>A collectible figure on a seamless white set, with low angles and shallow focus that give a desktop figure the scale of a film poster.</p></div>
   <div class="photo">
-    <figure class="c shot"><img src="assets/optimus1.jpg" alt="Collectible robot figure, front view"></figure>
-    <figure class="c shot"><img src="assets/optimus2.jpg" alt="Collectible robot figure, action pose"></figure>
-    <figure class="c shot"><img src="assets/optimus3.jpg" alt="Collectible robot figure, close angle"></figure>
+    <figure class="c shot"><img loading="lazy" decoding="async" src="assets/optimus1.jpg" alt="Collectible robot figure, front view"></figure>
+    <figure class="c shot"><img loading="lazy" decoding="async" src="assets/optimus2.jpg" alt="Collectible robot figure, action pose"></figure>
+    <figure class="c shot"><img loading="lazy" decoding="async" src="assets/optimus3.jpg" alt="Collectible robot figure, close angle"></figure>
   </div>
 </div></section>
 
@@ -235,14 +274,14 @@ footer h2{font-size:clamp(56px,10vw,140px);line-height:.9}
   </div>
   <div class="sub" style="margin-top:0"><h3>Collectible cinema tickets</h3><p>Premium-format ticket concepts, mocked up in 3D, of the kind cinemas give away to drive opening-week sales.</p></div>
   <div class="tix">
-    <figure><div class="shot"><img src="assets/ticket_miles.jpg" alt="Collectible ticket concept for Across the Spider-Verse"></div><figcaption>Across the Spider-Verse: IMAX ticket, front and back</figcaption></figure>
-    <figure><div class="shot"><img src="assets/ticket_dm4.jpg" alt="Collectible ticket concept for Despicable Me 4"></div><figcaption>Despicable Me 4: Dolby ticket, front and back</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" decoding="async" src="assets/ticket_miles.jpg" alt="Collectible ticket concept for Across the Spider-Verse"></div><figcaption>Across the Spider-Verse: IMAX ticket, front and back</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" decoding="async" src="assets/ticket_dm4.jpg" alt="Collectible ticket concept for Despicable Me 4"></div><figcaption>Despicable Me 4: Dolby ticket, front and back</figcaption></figure>
   </div>
   <div class="sub"><h3>Posters and merch</h3><p>Punk collage, torn type and hand lettering, made in Photoshop.</p></div>
   <div class="fan">
-    <figure><div class="shot"><img src="assets/hobie.jpg" alt="Hobie Brown collage poster"></div><figcaption>Hobie Brown wallpaper</figcaption></figure>
-    <figure><div class="shot"><img src="assets/spiderpunk.jpg" alt="Spider-Punk character poster"></div><figcaption>Spider-Punk poster</figcaption></figure>
-    <figure><div class="shot"><img src="assets/jinx.jpg" alt="Jinx phone case design"></div><figcaption>Arcane phone case</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" decoding="async" src="assets/hobie.jpg" alt="Hobie Brown collage poster"></div><figcaption>Hobie Brown wallpaper</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" decoding="async" src="assets/spiderpunk.jpg" alt="Spider-Punk character poster"></div><figcaption>Spider-Punk poster</figcaption></figure>
+    <figure><div class="shot"><img loading="lazy" decoding="async" src="assets/jinx.jpg" alt="Jinx phone case design"></div><figcaption>Arcane phone case</figcaption></figure>
   </div>
 </div></section>
 </main>
@@ -251,21 +290,21 @@ footer h2{font-size:clamp(56px,10vw,140px);line-height:.9}
 <section class="case band" id="experience"><div class="wrap xp">
   <h2>Experience</h2>
   <div>
-    <div class="job"><h3>Media Portfolio Director</h3><span class="when">May 2026 – now</span><span class="org">SUBSA, University of Sydney</span><ul><li>Lead a student media team covering photography, video and promotional content for society events.</li><li>Plan visuals for event campaigns and keep creative direction and the brand consistent with the committee.</li><li>Run media production end to end, from planning and shooting to editing and delivery.</li></ul></div>
-    <div class="job"><h3>Business Team Member, Marketing</h3><span class="when">Mar 2026 – now</span><span class="org">Sydney Motorsport</span><ul><li>Support brand communications, social promotion and outreach on Instagram, TikTok and LinkedIn.</li><li>Spot emerging social trends and turn them into timely Instagram Reels for the team.</li></ul></div>
-    <div class="job"><h3>Media Subcommittee Member</h3><span class="when">Mar 2026 – now</span><span class="org">Sydney Marketing Society</span><ul><li>Produce event videos and promotional material for networking events and industry panels.</li></ul></div>
+    <div class="job"><h3>Media Portfolio Director</h3><span class="when">May 2026 – Present</span><span class="org">SUBSA, University of Sydney</span><ul><li>Lead a student media team covering photography, video and promotional content for society events.</li><li>Plan visuals for event campaigns and keep creative direction and the brand consistent with the committee.</li><li>Run media production end to end, from planning and shooting to editing and delivery.</li></ul></div>
+    <div class="job"><h3>Business Team Member, Marketing</h3><span class="when">Mar 2026 – Present</span><span class="org">Sydney Motorsport</span><ul><li>Support brand communications, social promotion and outreach on Instagram, TikTok and LinkedIn.</li><li>Spot emerging social trends and turn them into timely Instagram Reels for the team.</li><li>Planned, shot and edited the team's 2026 car launch film single-handedly in two days.</li></ul></div>
+    <div class="job"><h3>Media Subcommittee Member</h3><span class="when">Mar 2026 – Present</span><span class="org">Sydney Marketing Society</span><ul><li>Produce event videos and promotional material for networking events and industry panels.</li></ul></div>
     <div class="job"><h3>Concierge</h3><span class="when">Dec 2025 – Jan 2026</span><span class="org">Amara Signature Hotel Shanghai</span><ul><li>Handled guest enquiries and coordinated with hotel departments to give fast, attentive service.</li></ul></div>
     <div class="job"><h3>Operations Assistant</h3><span class="when">Jul – Dec 2024</span><span class="org">Yoga Excellence, local yoga studio</span><ul><li>Supported the studio's brand refresh with promotional videos, posters and digital material for Dianping and WeChat.</li><li>Designed campaign posters and carousel graphics for the WeChat Official Account and Mini Program.</li><li>Kept online business listings up to date and supported clients and daily operations.</li></ul></div>
   </div>
 </div></section>
 
 <!-- TOOLKIT -->
-<section class="case band" id="toolkit"><div class="wrap">
-  <h2 style="margin-bottom:32px">Toolkit</h2>
+<section class="case band" id="skills"><div class="wrap">
+  <h2 style="margin-bottom:32px">Skills &amp; Tools</h2>
   <div class="kit">
-    <div><h3>Software</h3><p>Adobe Photoshop<br>Adobe Lightroom<br>DaVinci Resolve<br>CapCut</p></div>
-    <div><h3>Craft</h3><p>Campaign and social design<br>Short-form video and Reels<br>Event, product and city photography<br>Sony A7CII, 4K capture</p></div>
-    <div><h3>Background</h3><p>Bachelor of Engineering (Mechanical), University of Sydney, graduating 2028<br>English (fluent), Mandarin (native)</p></div>
+    <div><h3>Software</h3><p>Adobe Photoshop<br>Adobe Lightroom<br>DaVinci Resolve<br>CapCut<br>Canva</p></div>
+    <div><h3>Craft</h3><p>Launch and brand films<br>Campaign and social design<br>Short-form video and Reels<br>Event, product and city photography<br>Sony α7C II, 4K capture</p></div>
+    <div><h3>Background</h3><p>Bachelor of Engineering (Honours) (Mechanical Engineering), Dalyell Scholars Stream, University of Sydney, Feb 2025 – Nov 2028 (expected)<br>English (fluent), Mandarin (native)</p></div>
   </div>
 </div></section>
 
@@ -277,7 +316,8 @@ footer h2{font-size:clamp(56px,10vw,140px);line-height:.9}
     <div><span>LinkedIn</span><a href="https://www.linkedin.com/in/jitao-ye">linkedin.com/in/jitao-ye</a></div>
     <div><span>Instagram</span><a href="https://www.instagram.com/cyber_yap">@cyber_yap</a></div>
   </div>
-  <p class="small">Sydney, Australia · Australian work rights · Open to brand, creative and content marketing roles</p>
+  <p class="dl"><a href="Jitao_Ye_Resume.pdf" target="_blank" rel="noopener">Download resume (PDF)</a><a href="Jitao_Ye_Portfolio.pdf" target="_blank" rel="noopener">Download portfolio (PDF)</a></p>
+  <p class="small">Sydney, Australia · Australian Permanent Resident · Open to brand, creative and content marketing roles</p>
 </div></footer>
 
 <div id="lb" role="dialog" aria-label="Enlarged image"><img alt=""></div>
@@ -288,7 +328,9 @@ footer h2{font-size:clamp(56px,10vw,140px);line-height:.9}
   lb.addEventListener('click',()=>lb.classList.remove('on'));
   document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
   const v=document.getElementById('heroVid');
-  if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause()}
+  const c=navigator.connection||{};
+  const ok=!matchMedia('(prefers-reduced-motion: reduce)').matches&&!c.saveData&&!/(^|-)2g$/.test(c.effectiveType||'')&&innerWidth>600;
+  if(ok){v.src=v.dataset.src;v.play().catch(()=>{})}else{v.style.display='none'}
 }
 </script>
 </body>
