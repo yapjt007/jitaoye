@@ -40,6 +40,19 @@ nav a{text-decoration:none;opacity:.85}
 nav a:hover{opacity:1;color:var(--red2)}
 nav{text-shadow:0 1px 6px #0009}
 nav>div{margin-left:auto}
+.wm{position:relative}
+.wm summary{list-style:none;cursor:pointer;opacity:.85;display:inline-flex;align-items:center;gap:6px}
+.wm summary::-webkit-details-marker{display:none}
+.wm summary::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+.wm[open] summary::after{transform:rotate(-135deg) translateY(-1px)}
+.wm summary:hover,.wm[open] summary{opacity:1;color:var(--red2)}
+.wmenu{position:absolute;left:-12px;top:calc(100% + 12px);z-index:40;background:#151513;border:1px solid var(--line);border-radius:12px;padding:6px;min-width:300px;width:max-content;display:grid;gap:2px;flex-wrap:nowrap;box-shadow:0 12px 30px #0008;text-shadow:none}
+.wmenu a{white-space:nowrap;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 12px;border-radius:8px;opacity:1;font-size:15px;min-height:44px;color:var(--ink)}
+.wmenu a span{font-size:12px;color:var(--mute);border:1px solid var(--line);border-radius:4px;padding:1px 6px}
+.wmenu a:hover{background:var(--red);color:#fff}
+.wmenu a:hover span{color:#fff;border-color:#fff8}
+@media(max-width:600px){.wmenu{position:fixed;left:16px;right:16px;top:96px;min-width:0;width:auto}}
+
 nav a.cta{opacity:1;background:var(--red);color:#fff;font-weight:600;font-size:15px;padding:7px 16px;border-radius:999px;text-shadow:none;text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
 nav a.cta:hover{background:var(--red2);color:#fff}
 .dlm{position:relative;z-index:40}
@@ -145,7 +158,14 @@ footer h2{font-size:clamp(56px,10vw,140px);line-height:.9}
 </style>
 </head>
 <body>
-<nav><b>JITAO YE</b><div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div><a class="cta" href="Jitao_Ye_Portfolio.pdf" target="_blank" rel="noopener">Portfolio PDF</a></nav>
+<nav><b>JITAO YE</b><div><details class="wm"><summary>Work</summary><div class="wmenu">
+<a href="#launch">SM25B: the launch film<span>Video</span></a>
+<a href="#yoga">Yoga Excellence campaign<span>Design</span></a>
+<a href="#bnd">Brand New Day<span>Video</span></a>
+<a href="#china">3 Months in China<span>Video</span></a>
+<a href="#photo">Vivid Sydney<span>Photo</span></a>
+<a href="#design">Collectible cinema tickets<span>Design</span></a>
+</div></details><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div><a class="cta" href="Jitao_Ye_Portfolio.pdf" target="_blank" rel="noopener">Portfolio PDF</a></nav>
 
 <header class="hero">
   <img class="poster" src="assets/bnd_33.jpg" alt="">
@@ -184,7 +204,7 @@ footer h2{font-size:clamp(56px,10vw,140px);line-height:.9}
     <div><dt>Client</dt><dd>Sydney Motorsport, University of Sydney</dd></div>
     <div><dt>My role</dt><dd>Sole director, videographer and editor</dd></div>
     <div><dt>Timeline</dt><dd>Final cut within 2 days of filming</dd></div>
-    <div><dt>Deliverable</dt><dd>81-second 4K launch film</dd></div>
+    <div><dt>Deliverable</dt><dd>81-second launch film</dd></div>
   </dl>
   <figure class="reel"><video controls playsinline preload="none" poster="assets/sm_52.jpg" src="assets/launch.mp4"></video></figure>
   <div class="stills">
@@ -237,7 +257,7 @@ footer h2{font-size:clamp(56px,10vw,140px);line-height:.9}
     <div><span class="kind p">Personal work · Short-form video</span><h2>Brand New Day: Sydney, seen up close</h2></div>
     <p>A 55-second personal city diary inspired by the mood and title of <i>Spider-Man: Brand New Day</i>. Everyday moments around Sydney’s harbour, wildlife and people come together through simple cuts, music and a relaxed pace.</p>
   </div>
-  <dl class="facts"><div><dt>My role</dt><dd>Plan, film, edit</dd></div><div><dt>Platform</dt><dd>Instagram</dd></div><div><dt>Length</dt><dd>0:55, 4K</dd></div><div><dt>Camera</dt><dd>Sony α7C II</dd></div></dl>
+  <dl class="facts"><div><dt>My role</dt><dd>Plan, film, edit</dd></div><div><dt>Platform</dt><dd>Instagram</dd></div><div><dt>Length</dt><dd>0:55</dd></div><div><dt>Camera</dt><dd>Sony α7C II</dd></div></dl>
   <figure class="reel"><video controls playsinline preload="none" poster="assets/bnd_33.jpg" src="assets/brand_new_day.mp4"></video></figure>
   <div class="stills">
     <div class="shot"><img loading="lazy" decoding="async" src="assets/bnd_11.jpg" alt="Giraffes with the Opera House behind"></div>
@@ -258,7 +278,7 @@ footer h2{font-size:clamp(56px,10vw,140px);line-height:.9}
     <div><span class="kind">Personal work · Short-form video</span><h2>3 Months in China</h2></div>
     <p>An 18-second montage of moments from three months in China, edited around a Chinese New Year theme. Quick cuts, bold red graphics and playful compositing bring the footage together through rhythm and atmosphere.</p>
   </div>
-  <dl class="facts"><div><dt>My role</dt><dd>Film, edit, composite</dd></div><div><dt>Platform</dt><dd>Instagram</dd></div><div><dt>Length</dt><dd>0:18, 4K</dd></div><div><dt>Theme</dt><dd>Chinese New Year</dd></div></dl>
+  <dl class="facts"><div><dt>My role</dt><dd>Film, edit, composite</dd></div><div><dt>Platform</dt><dd>Instagram</dd></div><div><dt>Length</dt><dd>0:18</dd></div><div><dt>Theme</dt><dd>Chinese New Year</dd></div></dl>
   <figure class="reel"><video controls playsinline preload="none" poster="assets/ny_2.jpg" src="assets/new_year.mp4"></video></figure>
   <div class="stills">
     <div class="shot"><img loading="lazy" decoding="async" src="assets/ny_cover.jpg" alt="Lion dance head in red light"></div>
@@ -340,6 +360,10 @@ footer h2{font-size:clamp(56px,10vw,140px);line-height:.9}
   document.querySelectorAll('.shot img').forEach(i=>i.addEventListener('click',()=>{li.src=i.src;li.alt=i.alt;lb.classList.add('on')}));
   lb.addEventListener('click',()=>lb.classList.remove('on'));
   document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+  const wm=document.querySelector('.wm');
+  document.addEventListener('click',e=>{if(wm.open&&!wm.contains(e.target))wm.open=false});
+  wm.querySelectorAll('.wmenu a').forEach(a=>a.addEventListener('click',()=>{wm.open=false}));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')wm.open=false});
   const v=document.getElementById('heroVid');
   const c=navigator.connection||{};
   const ok=!matchMedia('(prefers-reduced-motion: reduce)').matches&&!c.saveData&&!/(^|-)2g$/.test(c.effectiveType||'')&&innerWidth>600;
