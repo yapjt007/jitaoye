@@ -112,6 +112,12 @@ figcaption{color:var(--mute);font-size:14px;margin-top:10px}
 .red .kind,.red .facts dt,.red figcaption{color:#ffd9d4}
 .red .head p,.red .cols p{color:#fff0ec}
 .red .facts{border-color:#ffffff44}
+.dng{display:grid;grid-template-columns:2fr 1.5fr 1.5fr;gap:clamp(8px,1.2vw,14px)}
+.dng figure{margin:0}
+.dng .v{grid-row:span 2}
+.dng .w{grid-column:span 2;aspect-ratio:3/2}
+.dng figure:not(.v):not(.w){aspect-ratio:3/2}
+@media(max-width:600px){.dng{grid-template-columns:1fr 1fr}.dng .v{grid-row:auto;grid-column:span 2;aspect-ratio:2/3}}
 .photo{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(8px,1.2vw,14px)}
 .photo .a{grid-column:span 4;aspect-ratio:3/2}
 .photo .b{grid-column:span 2;display:grid;gap:clamp(8px,1.2vw,14px)}
@@ -160,10 +166,10 @@ footer h2{font-size:clamp(56px,10vw,140px);line-height:1.04}
 <body>
 <nav><b>JITAO YE</b><div><details class="wm"><summary>Work</summary><div class="wmenu">
 <a href="#launch">SM25B: the launch film<span>Video</span></a>
+<a href="#designnight">Design Night<span>Photo</span></a>
 <a href="#yoga">Yoga Excellence campaign<span>Design</span></a>
 <a href="#bnd">Brand New Day<span>Video</span></a>
 <a href="#china">3 Months in China<span>Video</span></a>
-<a href="#designnight">Design Night<span>Photo</span></a>
 <a href="#photo">Vivid Sydney<span>Photo</span></a>
 <a href="#product">Product shoot<span>Photo</span></a>
 <a href="#design">Collectible cinema tickets<span>Design</span></a>
@@ -190,6 +196,21 @@ footer h2{font-size:clamp(56px,10vw,140px);line-height:1.04}
   <div class="cols">
     <div><h3>The story</h3><p>The film moves from a driver preparing to the engineering behind the car, before building towards the final reveal and team introductions.</p></div>
     <div><h3>Team &amp; sponsor visibility</h3><p>On-screen titles introduce the team leads, while sponsor logos feature in the footage and closing credits.</p></div>
+  </div>
+</div></section>
+
+<!-- DESIGN NIGHT -->
+<section class="case band" id="designnight"><div class="wrap">
+  <div class="head">
+    <div><span class="kind p">Event photography · Automotive</span><h2>Design Night</h2></div>
+    <p>Sydney Motorsport’s cars photographed at the team’s Design Night: low, wide angles for the full cars, tight details of the livery and cockpit, and edited frames that add motion streaks behind the cars.</p>
+  </div>
+  <dl class="facts"><div><dt>My role</dt><dd>Photography and editing</dd></div><div><dt>Event</dt><dd>Sydney Motorsport Design Night</dd></div><div><dt>Tools</dt><dd>Sony α7C II, Tamron 28–200mm, Adobe Lightroom Classic, Adobe Photoshop</dd></div></dl>
+  <div class="dng">
+    <figure class="v shot"><img loading="lazy" decoding="async" src="assets/dn_vertical.jpg" alt="Vertical detail of the car with University of Sydney lettering in the foreground"></figure>
+    <figure class="w shot"><img loading="lazy" decoding="async" src="assets/dn_car1.jpg" alt="Car in side profile with motion streaks behind it"></figure>
+    <figure class="shot"><img loading="lazy" decoding="async" src="assets/dn_car2.jpg" alt="Two cars on display with sweeping motion streaks"></figure>
+    <figure class="shot"><img loading="lazy" decoding="async" src="assets/dn_cockpit.jpg" alt="Steering wheel and Sydney Motorsport display in the cockpit"></figure>
   </div>
 </div></section>
 
@@ -238,22 +259,6 @@ footer h2{font-size:clamp(56px,10vw,140px);line-height:1.04}
   <div class="cols">
     <div><h3>Visual style</h3><p>A consistent red palette connects the footage, title cards and transitions, giving the edit a festive feel.</p></div>
     <div><h3>Technique</h3><p>Cut-out masks, layered footage and unexpected changes in scale add a playful element to the travel montage.</p></div>
-  </div>
-</div></section>
-
-<!-- DESIGN NIGHT -->
-<section class="case band" id="designnight"><div class="wrap">
-  <div class="head">
-    <div><span class="kind p">Event photography · Automotive</span><h2>Design Night</h2></div>
-    <p>Sydney Motorsport’s cars photographed at the team’s Design Night: low, wide angles for the full cars, and tight details of the livery, cockpit and sponsor branding.</p>
-  </div>
-  <dl class="facts"><div><dt>My role</dt><dd>Photography and editing</dd></div><div><dt>Event</dt><dd>Sydney Motorsport Design Night</dd></div><div><dt>Tools</dt><dd>Sony α7C II, Tamron 28–200mm, Adobe Lightroom Classic</dd></div></dl>
-  <div class="photo">
-    <figure class="a shot"><img loading="lazy" decoding="async" src="assets/dn_front.jpg" alt="Formula Student car from a low front three-quarter angle beside the sponsor banner"></figure>
-    <div class="b"><div class="shot"><img loading="lazy" decoding="async" src="assets/dn_side.jpg" alt="Car in side profile on the workshop floor"></div><div class="shot"><img loading="lazy" decoding="async" src="assets/dn_livery.jpg" alt="Lion livery with University of Sydney lettering in the foreground"></div></div>
-    <figure class="c shot"><img loading="lazy" decoding="async" src="assets/dn_cockpit.jpg" alt="Steering wheel and Sydney Motorsport display in the cockpit"></figure>
-    <figure class="c shot"><img loading="lazy" decoding="async" src="assets/dn_inspect.jpg" alt="Guest looking into the cockpit"></figure>
-    <figure class="c shot"><img loading="lazy" decoding="async" src="assets/dn_wide.jpg" alt="Two cars on display in the workshop"></figure>
   </div>
 </div></section>
 
